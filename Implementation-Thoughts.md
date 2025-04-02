@@ -1,6 +1,14 @@
 # 3/27/2025
 
 * ~~Currently implementing a dynamic dispatch-y design that doesn't make much sense. Each Replica type handles gets and puts differently. The handlers for such messages shouldn't be generic.~~ (handled 3/28/2025)
-* Consider adding pre-commit hooks for prettier
+* ~~Consider adding pre-commit hooks for prettier.~~
+
+# 4/2/2025
+
+* There is some nuance with repeated vote availability. Specifically, if a follower voted for a candidate but for some reason the candidate restarted the election. The follower still has votedFor set to the candidate. How do you decide whether it's okay to give your vote again? Some invariants probably exist because of term and log checks that may have happened by this point. 
+
+* Listeners should be setup within the run{replica_type} function and destroyed before the promise returns the converted replica. This is only fixed for the follower case so far. 
+
+* This is a more general fix, but clearly I'm not giving elections enough time to run. 
 
 
