@@ -11,4 +11,8 @@
 
 * This is a more general fix, but clearly I'm not giving elections enough time to run. 
 
+# 4/8/2025
+
+* Actually send vote requests when beginning to run a candidate, lol. Clearly responsible (at least partly), to elections not running as of rn
+
 
