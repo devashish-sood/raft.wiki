@@ -13,6 +13,6 @@
 
 # 4/8/2025
 
-* Actually send vote requests when beginning to run a candidate, lol. Clearly responsible (at least partly), to elections not running as of rn
+* ~~Actually send vote requests when beginning to run a candidate, lol. Clearly responsible (at least partly), to elections not running as of rn~~
 
 
