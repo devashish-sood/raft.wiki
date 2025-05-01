@@ -17,9 +17,9 @@
 
 # 4/29/2025
 
-~~Two edge cases currently - ~~
-* ~~Correctly handle difference between gets for messages that have not yet been applied vs gets for kv pairs that were never put. Involves keeping a set of all put keys probably 
-* Some sessions see two leaders being elected by the end. Why?~~
+~~Two edge cases currently -~~
+* ~~Correctly handle difference between gets for messages that have not yet been applied vs gets for kv pairs that were never put. Involves keeping a set of all put keys probably~~
+* ~~Some sessions see two leaders being elected by the end. Why?~~
 
 
 # 5/1/2025
