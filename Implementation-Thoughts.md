@@ -23,5 +23,7 @@
 
 
 # 5/1/2025
-Improve latency for puts (send them immediately on enough acks, instead of waiting for the commit index to get updated tbh). 
+* ~~Improve latency for puts (send them immediately on enough acks, instead of waiting for the commit index to get updated tbh). I'm stupid p2~~
+* Probably should implement the 'only commit current term' behavior
+* 
 
